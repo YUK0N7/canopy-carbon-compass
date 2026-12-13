@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- HEI and carbon math live only in src/lib/engine.ts and src/lib/carbon-engine.ts (pure, UI-free) — spec requires deterministic engines.
+- Guidance: AI via server fn getClimateAdvice; any AI error, invalid/forbidden output, offline or 20s client wait falls back to src/lib/fallback-advice.ts (pure, runs in browser) and is labelled rule-based.
